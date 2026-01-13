@@ -48,7 +48,7 @@ Components at a glance:
 |[![Calendar 1](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/calendar1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-1)|[![Calendar 2](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/calendar2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-2)|[![Calendar 3](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/calendar3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-3)|
 
 |[Cards 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[Cards 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-2)|[Cards 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-3)|
-| ------------- | ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- |
 |[![Cards 1](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[![Cards 2](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/cards2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-2)|[![Cards 3](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/cards3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-3)|
 
 
@@ -58,5 +58,5 @@ Components at a glance:
 
 
 |[Login 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[Login 1 Dark](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[Login 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|[Login 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-3)|
-| ------------- | ------------- | ------------- |
+| ------------- | ------------- | ------------- | ------------- |
 |[![Login v1](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/login1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[![Login v1 Dark](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/login1dark.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[![Login v2](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/login2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|[![Login v3](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/login3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-3)|
