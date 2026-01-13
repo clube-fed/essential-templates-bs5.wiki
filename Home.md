@@ -18,8 +18,7 @@ Jump to:
 [Quick Links](https://github.com/clube-fed/essential-templates-bs5/wiki/Quick-Links) , 
 [Sitewide Object Plugins](https://github.com/clube-fed/essential-templates-bs5/wiki/Sitewide-Object-Plugins) ,
 [Staff Directory View Plugin](https://github.com/clube-fed/essential-templates-bs5/wiki/Staff---Directory-View-Plugin) , 
-[Style Guide](https://github.com/clube-fed/essential-templates-bs5/wiki/Style-Guide) ,
-[Subnav](https://github.com/clube-fed/essential-templates-bs5/wiki/Subnav), [Masonry Image Collage](https://github.com/clube-fed/essential-templates-bs5/wiki/Masonry-Image-Collage-(Premier-&-Platinum))
+[Style Guide](https://github.com/clube-fed/essential-templates-bs5/wiki/Style-Guide) , [Masonry Image Collage](https://github.com/clube-fed/essential-templates-bs5/wiki/Masonry-Image-Collage-(Premier-&-Platinum))
 
 ***
 Here is [a PDF](#) that the Design Team generated to summarize each page of the Essential Template designs.
