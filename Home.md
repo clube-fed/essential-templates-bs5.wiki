@@ -40,7 +40,7 @@ Components at a glance:
 |[![Basic Scrolling Album](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/albums-basic-scrolling.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#basic-scrolling-album)|[![Basic Thumbnails Gallery](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/albums-basic-thumbs.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#basic-thumbnails-gallery)|[![Album 1](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/album1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#album-1)|[![Album 2](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/album2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#album-2)|[![Album 3](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/album3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#album-3)
 
 |[Articles 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Articles#articles-1)|
-| ------------- | ------------- |
+| ------------- |
 |[![Articles v1](https://static.clubessential.com/sites/SummitParkGolfCountryClub2026/images/githubwiki/articles1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Articles#articles-1)|
 
 |[Calendar 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-1)|[Calendar 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-2)|[Calendar 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-3)|
