@@ -22,9 +22,7 @@ Jump to:
 [Subnav](https://github.com/clube-fed/essential-templates-bs5/wiki/Subnav), [Masonry Image Collage](https://github.com/clube-fed/essential-templates-bs5/wiki/Masonry-Image-Collage-(Premier-&-Platinum))
 
 ***
-Here is the [Invision link](https://invis.io/W5UT2F23687) that is being passed around for sharing with clients.
-
-Here is [a PDF](https://clubessential.s3.us-east-1.amazonaws.com/sites/SummitParkGolfCountryClub2026/PreDesignedLayouts2020_Notes.pdf) that the Design Team generated to summarize each page of the Essential Template designs.
+Here is [a PDF](#) that the Design Team generated to summarize each page of the Essential Template designs.
 
 ***
 Components at a glance:
