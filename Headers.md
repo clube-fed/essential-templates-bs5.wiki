@@ -44,7 +44,6 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 <!-- end header -->
 ```
 [Lock icon Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=265&ssid=100558&vnf=1)  
-[Button style Example](https://summitparkclub.com/)
 ***
 ### Header 2:
 ![Header v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header2.jpg)
