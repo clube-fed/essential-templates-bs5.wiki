@@ -12,18 +12,17 @@
 
 *Version-specific HTML:*
 ```html
-<div class="quick-links opt1">[MINI PAGE PLUGIN HERE]
-<div class="welcome">
-<h1>Welcome back, ##MEMNAME##!</h1>
+<div class="quick-links opt1" id="main">MINIPAGEPLUGINHERE
+<h1>Welcome back, <span class="d-inline-block">##MEMNAME##!</span></h1>
+UNORDEREDLISTMENUPLUGINHERE
 </div>
-[QUICK LINKS MENU PLUGIN HERE]
-</div>
+<!-- end quick-links opt1 -->
 ```
 **Example of icon classes to put in each quick link's Page Title Class field in Sitebuilder:**
 
 `nc-icon-outline users_circle-10`
 
-[Example](https://summitparkclub.com/)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=307&ssid=100612&vnf=1)
 ***
 
 ### Quick Links 2:
@@ -31,13 +30,19 @@
 
 *Version-specific HTML:*
 ```html
-<div class="quick-links opt2">[MINI PAGE PLUGIN HERE]
-<div class="welcome">
-<h1>Welcome back, ##MEMNAME##!</h1>
+<div class="container-xl two-column" id="main">
+<div class="row justify-content-center">
+<div class="col-lg-4 order-lg-last mb-5">
+<div class="border quick-links opt2">UNORDEREDLISTMENUPLUGINHERE</div>
+<div class="border text-center">MINIPAGEPLUGINHERE</div>
 </div>
-[QUICK LINKS MENU PLUGIN HERE]
+<div class="col-lg-8">
+<div class="calendar opt2">CALENDARPLUGINHERE</div>
+<!-- end calendar -->
+</div>
+</div>
 </div>
 ```
 
-[Example](https://summitparkclub.com/)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=308&ssid=100613&vnf=1)
 ***
