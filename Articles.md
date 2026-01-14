@@ -14,27 +14,30 @@ Archived: [Bootstrap 4 Articles](https://github.com/clube-fed/essential-template
 
 *Version-specific HTML:*
 ```html
+<div class="bg-gray">
+<div class="container">
+<div class="row justify-content-center">
+<div class="col">
 <div class="articles opt1">
-<div class="priv-hm-title">Latest News</div>
-[ARTICLES PLUGIN HERE]
-<a class="view-all-link" href="default.aspx?p=v35ArticleList&ssid=">Archived News</a>
+<div class="priv-hm-title">Latest News &amp; Announcements</div>
+<a class="view-all-link" href="https://www.summitparkclub.com/default.aspx?p=v35ArticleList&amp;ssid=">View News Articles</a>
+ARTICLESPLUGINHERE
 </div>
-[MINIPAGE PLUGIN HERE]
+<!-- end articles -->
+</div>
+</div>
+</div>
+</div>
 ```
 *Articles - **Item HTML**:*
 ```html
-<a href="##ARTICLELINK##" class="article-title">##SUBJECT##</a>
-<div class="article-date">Posted ##POSTDATE##</div>
-```
-[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=21&ssid=100064&vnf=1)
-
-*Two Column HTML*
-```html
-<div class="container-fluid two-column">
-<div class="row">
-<div class="col-lg-9">Calendar</div>
-<div class="col-lg-3">Articles</div>
+<a class="article-wrap" href="##ARTICLELINK##">
+<div class="article-info">
+<!--<div class="article-postdate">Posted ##POSTDATE##</div>-->
+<div class="article-subject">##SUBJECT##</div>
+<div class="article-cta"><span class="nc-icon-outline arrows-1_circle-right-37"></span></div>
 </div>
-</div>
+</a>
 ```
+[Example](https://www.summitparkclub.com/)
 ***
