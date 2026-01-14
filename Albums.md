@@ -173,36 +173,36 @@ aBeforeTransition(gallerySettings);
 *Version-specific HTML:*
 ```html
 <div class="scroll-album">
-[PHOTO ALBUM PLUGIN HERE]
+PHOTOALBUMPLUGINHERE
 </div>
 ```
 **Photo Album Settings:**
 
-![Basic Scrolling Album Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-scrolling-settings.jpg)
+![Basic Scrolling Album Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/scrollalbumsettings.png)
 
 **Fields to copy/paste:**
 
 *Next Image/Page Text:* 
 ```html
-<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>
+<em class="nc-icon-glyph arrows-1_minimal-right"><span class="visually-hidden">Next</span></em>
 ```
 
 *Previous Image/Page Text:* 
 ```html
-<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>
+<em class="nc-icon-glyph arrows-1_minimal-left"><span class="visually-hidden">Previous</span></em>
 ```
 
 *Events:* (all fields empty)
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="album-image" style="background-image:url(##IMAGEPATH##);">
-<span style="opacity: 0;">##IMAGE##</span>
+<div class="album-image">
+##IMAGE##
 ##PREVIOUSIMAGE####NEXTIMAGE##
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/default.aspx?p=DynamicModule&pageid=9&ssid=100048)
+[Example](#)
 ***
 
 ### Basic Thumbnails Gallery:
@@ -216,18 +216,18 @@ aBeforeTransition(gallerySettings);
 ```
 **Photo Album Settings:**
 
-![Basic Thumbnails Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/albums-thumbs-settings.jpg)
+![Basic Thumbnails Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/thumbsalbumssettings.png)
 
 **Fields to copy/paste:**
 
 *Next Image/Page Text:* 
 ```html
-<em class="nc-icon-glyph arrows-1_minimal-right"><span class="sr-only">Next</span></em>
+<em class="nc-icon-glyph arrows-1_minimal-right"><span class="visually-hidden">Next</span></em>
 ```
 
 *Previous Image/Page Text:* 
 ```html
-<em class="nc-icon-glyph arrows-1_minimal-left"><span class="sr-only">Previous</span></em>
+<em class="nc-icon-glyph arrows-1_minimal-left"><span class="visually-hidden">Previous</span></em>
 ```
 
 *Events* - OnPluginLoadFinish:
