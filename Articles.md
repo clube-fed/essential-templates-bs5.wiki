@@ -20,7 +20,7 @@ Archived: [Bootstrap 4 Articles](https://github.com/clube-fed/essential-template
 <div class="col">
 <div class="articles opt1">
 <div class="priv-hm-title">Latest News &amp; Announcements</div>
-<a class="view-all-link" href="https://www.summitparkclub.com/default.aspx?p=v35ArticleList&amp;ssid=">View News Articles</a>
+<a class="view-all-link" href="VIEWARTICLESLINKHERE">View News Articles</a>
 ARTICLESPLUGINHERE
 </div>
 <!-- end articles -->
