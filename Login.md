@@ -1,14 +1,18 @@
 ## Overview:
 
 **Jump to:**
-|[Login 1](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1)|[Login 2](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2)|[Login 3](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)|
-| ------------- | ------------- | ------------- |
-|[![Login v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-1)|[![Login v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-2)|[![Login v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Login#login-3)|
+|[Login 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[Login 1 Dark](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|
+| ------------- | ------------- |
+|[![Login v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[![Login v1 Dark](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1dark.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|
+
+|[Login 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|[Login 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-3)|
+| ------------- | ------------- |
+|[![Login v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|[![Login v3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-3)|
 
 ***
 
 ### Login 1:
-![Login v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-1.jpg)
+![Login v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -41,10 +45,25 @@
 <div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=114&ssid=100359&vnf=1)
+[Example](https://summitparkclub.com/)
+***
+### Login 1 Dark:
+![Login v1 Dark](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1dark.jpg)
+
+*Version-specific HTML:*
+```html
+<div id="login-bg" class="login opt1">
+<div class="login-bg-img">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-wrap">
+<div class="login-logo"><a href="HOMEPAGEURL"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SiteSpecificFolder/images/logo_vert.svg" border="0" alt="Club logo"></a></div>
+<div class="login-instruct">[MINIPAGE PLUGIN HERE]</div>
+<div class="login-inputs">[LOGIN PLUGIN HERE]</div>
+</div>
+</div>
+```
 ***
 ### Login 2:
-![Login v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-2.jpg)
+![Login v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -81,10 +100,10 @@
 <div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=115&ssid=100360&vnf=1)
+[Example](https://summitparkclub.com/)
 ***
 ### Login 3:
-![Login v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/login-3.jpg)
+![Login v3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login3.jpg)
 
 *Version-specific HTML:*
 
@@ -123,5 +142,5 @@
 <div class="login-inputs_link">##REENTERSITE##</div>
 </div>
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=116&ssid=100361&vnf=1)
+[Example](https://summitparkclub.com/)
 ***
