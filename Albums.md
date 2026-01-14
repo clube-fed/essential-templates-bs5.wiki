@@ -211,12 +211,12 @@ PHOTOALBUMPLUGINHERE
 *Version-specific HTML:*
 ```html
 <div class="thumbs-album">
-[PHOTO ALBUM PLUGIN HERE]
+PHOTOALBUMPLUGINHERE
 </div>
 ```
 **Photo Album Settings:**
 
-![Basic Thumbnails Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/thumbsalbumssettings.png)
+![Basic Thumbnails Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/thumbsalbumsettings.png)
 
 **Fields to copy/paste:**
 
