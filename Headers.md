@@ -28,14 +28,16 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 ```html
 <header class="opt1">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
-<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<div class="container-fluid">
+<a class="navbar-brand" href="LINKTOHOMEPAGE"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderColor2x.png" alt="Club logo" width="216"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
 <span class="icon-bar bar-three"></span>
 </button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">[MENU PLUGIN HERE]</div>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">UNORDEREDLISTMENUPLUGINHERE</div>
 <!-- end navbar-collapse -->
+</div>
 </nav>
 <!-- end navbar -->
 </header>
@@ -55,16 +57,18 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 
 *Version-specific HTML:*
 ```html
-<header class="opt3">
+<header class="opt2">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
-<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<div class="container-fluid">
+<a class="navbar-brand" href="LINKTOHOMEPAGE"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderWhite2x.png" alt="Club logo" width="216"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
 <span class="icon-bar bar-three"></span>
 </button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">[MENU PLUGIN HERE]</div>
+<div class="collapse navbar-collapse" id="navbarSupportedContent"> UNORDEREDLISTMENUPLUGINHERE </div>
 <!-- end navbar-collapse -->
+</div>
 </nav>
 <!-- end navbar -->
 </header>
@@ -80,31 +84,24 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 
 *Version-specific HTML:*
 ```html
-<header class="opt4">
-<nav class="navbar hideNav">
-<a class="navbar-brand" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
-<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<header class="opt3">
+<nav class="navbar navbar-expand-xl hideNav">
+<div class="container-fluid">
+<a class="navbar-brand" href="LINKTOHOMEPAGE"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderWhite2x.png" alt="Club logo" width="216" class="d-none d-xl-block"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderColor2x.png" alt="Club logo" width="216" class="d-xl-none"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
 <span class="icon-bar bar-three"></span>
-<span class="menu-label">Menu</span>
 </button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent">[MENU PLUGIN HERE]</div>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">UNORDEREDLISTMENUPLUGINHERE</div>
 <!-- end navbar-collapse -->
+</div>
 </nav>
 <!-- end navbar -->
 </header>
 <!-- end header -->
 ```
-*Version-specific js:*
-```javascript
-$j('header.opt4').each(function(){
-    $j('.navbar-nav > li:last-child > .nav-link', this).clone().removeClass('.nav-link').addClass('log-link').appendTo('.navbar');    
-    $j('a.log-link', this).text('Login');
-    $j('a.log-link', this).wrap( "<div class='nav-log-wrap'></div>" );
-    $j('a.log-link', this).prepend( "<span class='nc-icon-outline ui-1_lock'></span>" );
-});
-```
+
 [Example](https://www.summitparkclub.com/)
 ***
 ### Header 4: 
@@ -116,20 +113,22 @@ $j('header.opt4').each(function(){
 
 *Version-specific HTML:*
 ```html
-<header class="opt5">
+<header class="opt4">
 <nav class="navbar navbar-expand-xl hideNav">
-<a class="navbar-brand" tabindex="-1" href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo.svg" alt="Club logo"></a>
-<button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+<div class="container-fluid">
+<a class="navbar-brand" tabindex="-1" href="LINKTOHOMEPAGE"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderColor2x.png" alt="Club logo" width="216"></a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
 <span class="icon-bar bar-one"></span>
 <span class="icon-bar bar-two"></span>
 <span class="icon-bar bar-three"></span>
 </button>
 <div class="collapse navbar-collapse" id="navbarSupportedContent">
-<div class="left-menu">[LEFT SIDE MENU PLUGIN HERE]</div>
-<div class="logo-container"><a href="[LINK TO HOME PAGE]"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/logo_emblem.svg" alt="Club logo"></a></div>
-<div class="right-menu">[RIGHT SIDE MENU PLUGIN HERE]</div>
+<div class="left-menu">UNORDEREDLISTMENUPLUGINHERE</div>
+<div class="logo-container"><a href="LINKTOHOMEPAGE"><img src="https://static.clubessential.com/CEFED/_Axis-Website/Sites/SITEFOLDERNAME/images/LogoHeaderWhite2x.png" alt="Club logo" width="216"></a></div>
+<div class="right-menu">UNORDEREDLISTMENUPLUGINHERE</div>
 </div>
 <!-- end navbar-collapse -->
+</div>
 </nav>
 <!-- end navbar -->
 </header>
@@ -146,7 +145,7 @@ $j('header.opt4').each(function(){
 ```html
 <div class="header-utility-bar">
 <div class="welcome">Welcome back, ##MEMNAME##!</div>
-<div class="quick-links opt4">UTILITYMENUPLUGINHERE</div>
+<div class="quick-links opt4">UNORDEREDLISTMENUPLUGINHERE</div>
 </div>
 ```
 [Example](https://www.summitparkclub.com/)
