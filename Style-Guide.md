@@ -8,7 +8,7 @@ Copy the below html and paste it into the page html of your Style Guide page. Th
 
 *Note: The globalScripts.js now includes script that automatically fills in the heading property values.
 
-For the two photo album demos, see [Basic Scroll Album](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-scrolling-album) and [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-2020/wiki/Albums#basic-thumbnails-gallery) for the code within the plugins.
+For the two photo album demos, see [Basic Scroll Album](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#basic-scrolling-album) and [Basic Thumbnails Gallery](https://github.com/clube-fed/essential-templates-bs5/wiki/Albums#basic-thumbnails-gallery) for the code within the plugins.
 
 For the icons section, assuming they are Nucleo icons, the classes for them can be found here: [Nucleo Outline](https://clubessential.s3.amazonaws.com/fonts/outline/demo.html), [Nucleo Glyph](https://clubessential.s3.amazonaws.com/fonts/glyph/demo.html), [Nucleo Mini](https://clubessential.s3.amazonaws.com/fonts/mini/demo.html).
 
