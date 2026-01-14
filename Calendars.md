@@ -2,15 +2,15 @@
 
 
 **Jump to:** 
-|[Calendar 1](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1)|[Calendar 2](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2)|[Calendar 3](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)|
+|[Calendar 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-1)|[Calendar 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-2)|[Calendar 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-3)|
 | ------------- | ------------- | ------------- |
-|[![Calendar 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-1)|[![Calendar 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-2)|[![Calendar 3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-3)|
+|[![Calendar 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-1)|[![Calendar 2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-2)|[![Calendar 3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Calendars#calendar-3)|
  
-Archived: [Calendar 4](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars#calendar-4---archived)
+Archived: [Bootstrap 4 Calendars](https://github.com/clube-fed/essential-templates-2020/wiki/Calendars)
 ***
 
 ### Calendar 1:
-![Calendar v1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-1.jpg)
+![Calendar v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -50,7 +50,7 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
 
 ***
 ### Calendar 2:
-![Calendar v2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-2.jpg)
+![Calendar v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -88,7 +88,7 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=118&ssid=100363&vnf=1)
+[Example](#)
 
 *Two Column HTML*
 ```html
@@ -101,7 +101,7 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
 ```
 ***
 ### Calendar 3:
-![Calendar v3](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/calendar-3.jpg)
+![Calendar v3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cal3.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -138,7 +138,7 @@ $j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=119&ssid=100364&vnf=1)
+[Example](#)
 ***
 ### Calendar 4 - Archived:
 ![Calendar v4](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/calendar-4.jpg)
@@ -235,5 +235,5 @@ $j('.calendar.opt4 > .mpContent:first-child').each(function(){
     $j(this).css('background-image', "url("+ $j('img', this).attr("src") +")");
 });
 ```
-[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=23&ssid=100066&vnf=1)
+[Example](#)
 ***
