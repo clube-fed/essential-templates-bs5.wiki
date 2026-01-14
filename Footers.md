@@ -3,7 +3,7 @@
 
 **Jump to:** 
 |[Footer 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Footers#footer-1)|
-| ------------- | ------------- |
+| ------------- |
 |[![Footer 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/footer1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Footers#footer-1)|
  
 Archived: [Bootstrap 4 Footers](https://github.com/clube-fed/essential-templates-2020/wiki/Footers)
