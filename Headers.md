@@ -48,7 +48,6 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 ***
 ### Header 2:
 ![Header v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header2.jpg)
-* Has character separating top nav items.
 * Left-aligned logo
 * Right-aligned navigation
 * Right-aligned login with icon
@@ -78,9 +77,7 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 ***
 ### Header 3:
 ![Header v3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header3.jpg)
-* Left-aligned hamburger menu (menu will flyout to display options)
-* Center-aligned logo
-* Right-aligned member login with icon
+* 
 
 *Version-specific HTML:*
 ```html
