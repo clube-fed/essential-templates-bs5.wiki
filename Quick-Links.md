@@ -2,13 +2,13 @@
 
 
 **Jump to:** 
-|[Quick Links 1](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[Quick Links 2](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
+|[Quick Links 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Quick-Links#quick-links-1)|[Quick Links 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Quick-Links#quick-links-2)|
 | ------------- | ------------- |
-|[![Quick Links 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-1)|[![Quick Links 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Quick-Links#quick-links-2)|
+|[![Quick Links 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/quicklinks1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Quick-Links#quick-links-1)|[![Quick Links 2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/quicklinks2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Quick-Links#quick-links-2)|
 ***
 
 ### Quick Links 1:
-![Quick Links 1](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-1.jpg)
+![Quick Links 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/quicklinks1.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -23,11 +23,11 @@
 
 `nc-icon-outline users_circle-10`
 
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=117&ssid=100362&vnf=1)
+[Example](https://summitparkclub.com/)
 ***
 
 ### Quick Links 2:
-![Quick Links 2](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/v2022/quick-links-2.jpg)
+![Quick Links 2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/quicklinks2.jpg)
 
 *Version-specific HTML:*
 ```html
@@ -39,5 +39,5 @@
 </div>
 ```
 
-[Example](https://summitparkclub.com/default.aspx?p=dynamicmodule&pageid=118&ssid=100363&vnf=1)
+[Example](https://summitparkclub.com/)
 ***
