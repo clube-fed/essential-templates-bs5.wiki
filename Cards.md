@@ -112,6 +112,12 @@ $j('.card-group.opt1 .card').each(function () {
 ![Cards v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards2.jpg)  
 *Version-specific HTML:*
 ```html
+<div class="container-fluid overlaps-banner">
+<div class="intro">
+<div class="row justify-content-center">
+<div class="col text-center">MINIPAGEPLUGINHERE</div>
+</div>
+</div>
 <div class="card-group opt2">
 <div class="card">
 <div class="card-img">MINIPAGEPLUGINHERE</div>
@@ -127,6 +133,7 @@ $j('.card-group.opt1 .card').each(function () {
 </div>
 </div>
 <!-- end card-group opt2 -->
+</div>
 ```
 *Version-specific JS:*
 ```javascript
