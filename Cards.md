@@ -4,9 +4,9 @@ Cards, aka Callouts, are leveraging bootstrap's card model.
 **Reference links:** [Bootstrap 5.3 Cards](https://getbootstrap.com/docs/5.2/components/card/)
 
 **Jump to:** 
-|[Cards 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[Cards 1 B](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[Cards 1 C](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|
+|[Cards 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[Cards 1 B](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1-b)|[Cards 1 C](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1-c)|
 | ------------- | ------------- | ------------- |
-|[![Cards 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[![Cards 1 B](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1b.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[![Cards 1 C](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1c.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|
+|[![Cards 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1)|[![Cards 1 B](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1b.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1-b)|[![Cards 1 C](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1c.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-1-c)|
 
 |[Cards 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-2)|[Cards 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Cards#cards-3)|
 | ------------- | ------------- |
