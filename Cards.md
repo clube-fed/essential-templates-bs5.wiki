@@ -66,7 +66,7 @@ $j('.card-group.opt1 .card').each(function () {
     $j(this).find('.card-text .mpContent a').contents().unwrap();
 });
 ```
-[Example](#)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=265&ssid=100558&vnf=1)
 ***
 ### Cards 1 B:
 ![Cards v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1b.jpg)  
@@ -92,6 +92,7 @@ $j('.card-group.opt1 .card').each(function () {
 </div>
 <!-- end card-group opt1b -->
 ```
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=266&ssid=100559&vnf=1)
 ***
 ### Cards 1 C:
 ![Cards v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards1c.jpg)  
@@ -105,6 +106,7 @@ $j('.card-group.opt1 .card').each(function () {
 </div>
 <!-- end card-group opt1c -->
 ```
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=265&ssid=100558&vnf=1)
 ***
 ### Cards 2:
 ![Cards v2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards2.jpg)  
@@ -153,7 +155,7 @@ $j('.card-group.opt2 .card').each(function () {
     $j(this).find('.card-text .mpContent a').contents().unwrap();
 });
 ```
-[Example](https://summitparkclub.com/)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=268&ssid=100561&vnf=1)
 ***
 ### Cards 3:
 ![Cards v3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/cards3.jpg)  
@@ -190,5 +192,5 @@ $j('.card-panels.opt3 .card').each(function () {
     }
 });
 ```
-[Example](https://summitparkclub.com/)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=267&ssid=100560&vnf=1)
 ***
