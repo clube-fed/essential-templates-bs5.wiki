@@ -65,7 +65,7 @@ Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates
 <span class="icon-bar bar-two"></span>
 <span class="icon-bar bar-three"></span>
 </button>
-<div class="collapse navbar-collapse" id="navbarSupportedContent"> UNORDEREDLISTMENUPLUGINHERE </div>
+<div class="collapse navbar-collapse" id="navbarSupportedContent">UNORDEREDLISTMENUPLUGINHERE</div>
 <!-- end navbar-collapse -->
 </div>
 </nav>
