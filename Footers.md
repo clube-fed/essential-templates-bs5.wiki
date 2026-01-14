@@ -15,15 +15,15 @@ Archived: [Bootstrap 4 Footers](https://github.com/clube-fed/essential-templates
 *Version-specific HTML:*
 ```html
 <footer class="opt1">
-<div>Summit Park Golf &amp; Country Club</div>
+<div class="social">UNORDEREDLISTMENUPLUGINHERE</div>
 <div>
 <ul>
-    <li><span class="nc-icon-glyph location_pin"></span>4600 McAuley Pl. Cincinnati, OH 45242</li>
-    <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18004481475">(800) 448-1475</a></li>
+    <li><span class="nc-icon-glyph location_pin"></span>1234 Streetname Dr. Cityname, ST 56789</li>
+    <li><span class="nc-icon-glyph ui-3_phone"></span>Phone: <a href="tel:+18001234567">(800) 123-4567</a></li>
     <li><span class="nc-icon-glyph ui-1_email-85"></span><a href="#">Contact Us</a></li>
-    <li>© ##CURRENTYEAR## Country Club. Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></li>
 </ul>
 </div>
+<div><span class="d-inline-block">© ##CURRENTYEAR## Country Club.</span> <span class="d-inline-block">Site by <a target="_blank" href="https://www.clubessential.com?pageRef=##REFLINK##">Clubessential</a></span></div>
 </footer>
 ```
 [Example](https://www.summitparkclub.com/)
