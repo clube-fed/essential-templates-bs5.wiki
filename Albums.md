@@ -21,28 +21,27 @@ Archived: [Bootstrap 4 Albums](https://github.com/clube-fed/essential-templates-
 *Version-specific HTML:*
 ```html
 <div class="banner opt1">
-[PHOTO ALBUM PLUGIN HERE]
-<div class="scroll-down">
-Discover Our Club
-<span class="nc-icon-outline arrows-1_minimal-down"></span>
+PHOTOALBUMPLUGINHERE
+<div class="banner-overlay">
+<div class="scroll-down"><span class="nc-icon-outline arrows-1_minimal-down"></span></div>
 </div>
 </div>
 <!-- end banner -->
 ```
 **Photo Album Settings:**
 
-![Album 1 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album1-settings.jpg)
+![Album 1 Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/album1settings.png)
 
 **Fields to copy/paste:**
 
 *Next Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="visually-hidden">Next Image</span>
 ```
 
 *Previous Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="visually-hidden">Previous Image</span>
 ```
 
 *Events > OnPluginLoadFinish:* 
@@ -58,13 +57,13 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
-<span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-image">
+##IMAGE##
 <div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/v2022/public-home-option1)
+[Example](#)
 ***
 
 ### Album 2:
@@ -73,87 +72,49 @@ aBeforeTransition(gallerySettings);
 *Version-specific HTML:*
 ```html
 <div class="banner opt2">
-[PHOTO ALBUM PLUGIN HERE]
+PHOTOALBUMPLUGINHERE
+<div class="banner-overlay">
+<div class="scroll-down"><span class="nc-icon-outline arrows-1_minimal-down"></span></div>
 </div>
+</div>
+<!-- end banner -->
 ```
 **Photo Album Settings:**
 
-![Album 2 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album2-settings.jpg)
+![Album 2 Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/album2settings.png)
 
 **Fields to copy/paste:**
 
 *Next Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="visually-hidden">Next Image</span>
 ```
 
 *Previous Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="visually-hidden">Previous Image</span>
 ```
 
 *Events > OnPluginLoadFinish:* 
 ```html
 aFirstLoad(gallerySettings);
-$j(".photoGalleryWrapDiv").each(function(i) {
-    $j('.counter').append('<li id="'+ $j(this).attr('id')  +'_listItem"></li>');
-    $j('.counter #' + gallerySettings.CurrentDivID + '_listItem').addClass('active');
-	var $jthis = $j(this);
-    if($jthis[0] === $j('.photoGalleryWrapDiv').last()[0]) {
-        $j(".counter").each(function(e) {
-			$j(this).children().sort(function(a, b){return ($j(b).attr('id')) < ($j(a).attr('id')) ? 1 : -1;}).appendTo(this);
-		});
-    }
-});
-$j('.counter li').click(function(){
- if($j(this).attr('id') != gallerySettings.CurrentDivID + '_listItem'){
- var ActiveID = gallerySettings.CurrentDivID;
- var NextID = $j(this).next('li').attr('id');//.replace('_listItem', '');
-//$j('#' + ActiveID).fadeOut(500);
- if($j(this).next('li').length = 0 ){
-  NextID = $j(this).parent().children('li').first().attr('id').replace('_listItem', '');
- }
- $j(".photoGalleryWrapDiv").each(function(i) {
- 	$j('.counter > li').removeClass();
- });
- gallerySettings.CurrentDivID = $j(this).attr('id').replace('_listItem', '');
- gallerySettings.NewDivID = NextID;
- gallerySettings.CurrentIndex = $j(this).index();
- gallerySettings.StopRotation();
- DoTransition(gallerySettings.TransType, $j(this).attr('id').replace('_listItem', ''), ActiveID,  
-
-gallerySettings.TransitionDuration);
- gallerySettings.TransitionComplete(NextID);
-}
-});
-setTimeout($j().responsifyPhotoAlbum, 750);
+$j().responsifyPhotoAlbum();
 ```
 
 *Events > OnBeforeTransitionStarts:* 
 ```html
 aBeforeTransition(gallerySettings);
-$j('.counter > li').removeClass();
-```
-
-*Events > OnAfterImageChange:* 
-```html
-$j('.counter #'+gallerySettings.CurrentDivID + '_listItem').addClass('active');
-$j().responsifyPhotoAlbum();
 ```
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
-<span style="opacity: 0;">##IMAGE##</span>
-<div class="banner-arrows">##PREVIOUSIMAGE##
-<div class="countWrap">
-<ul class="counter"></ul>
-    </div>
-    ##NEXTIMAGE##</div>
-    </div>
+<div class="banner-image">
+##IMAGE##
+<div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
+</div>
 ```
 
-[Example](https://www.summitparkclub.com/public-home-option2)
+[Example](#)
 ***
 
 ### Album 3:
@@ -162,26 +123,27 @@ $j().responsifyPhotoAlbum();
 *Version-specific HTML:*
 ```html
 <div class="banner opt3">
-[PHOTO ALBUM PLUGIN HERE]
-<div class="scroll-down">Discover The Club
-<span class="nc-icon-outline arrows-1_minimal-down"></span>
+PHOTOALBUMPLUGINHERE
+<div class="banner-overlay">
+<div class="scroll-down"><span class="nc-icon-outline arrows-1_minimal-down"></span></div>
 </div>
 </div>
+<!-- end banner -->
 ```
 **Photo Album Settings:**
 
-![Album 3 Gallery Settings](https://static.clubessential.com/sites/FED_2020_Essential_Sites/images/githubwiki/album3-settings.jpg)
+![Album 3 Gallery Settings](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/album3settings.png)
 
 **Fields to copy/paste:**
 
 *Next Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="aria-hidden:true;">Next Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-right"></i><span class="visually-hidden">Next Image</span>
 ```
 
 *Previous Image/Page Text:* 
 ```html
-<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="aria-hidden:true;">Previous Image</span>
+<i class="nc-icon-glyph arrows-1_minimal-left"></i><span class="visually-hidden">Previous Image</span>
 ```
 
 *Events > OnPluginLoadFinish:* 
@@ -197,13 +159,13 @@ aBeforeTransition(gallerySettings);
 
 *Image* - Plugin HTML Layout:
 ```html
-<div class="banner-image" style="background-image: url(##IMAGEPATH##);">
-<span style="opacity: 0;">##IMAGE##</span>
+<div class="banner-image">
+##IMAGE##
 <div class="banner-arrows">##PREVIOUSIMAGE####NEXTIMAGE##</div>
 </div>
 ```
 
-[Example](https://www.summitparkclub.com/v2022/public-home-option3)
+[Example](#)
 ***
 ### Basic Scrolling Album:
 ![Basic Scrolling Album](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/scrollalbum.jpg)
