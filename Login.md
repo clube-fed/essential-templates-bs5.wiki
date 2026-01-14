@@ -1,9 +1,9 @@
 ## Overview:
 
 **Jump to:**
-|[Login 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[Login 1 Dark](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|
+|[Login 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[Login 1 Dark](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1-dark)|
 | ------------- | ------------- |
-|[![Login v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[![Login v1 Dark](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1dark.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|
+|[![Login v1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1)|[![Login v1 Dark](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/login1dark.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-1-dark)|
 
 |[Login 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-2)|[Login 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Login#login-3)|
 | ------------- | ------------- |
