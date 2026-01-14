@@ -52,7 +52,7 @@ $j('.calendar.opt1 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](https://summitparkclub.com/)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=307&ssid=100612&vnf=1)
 
 ***
 ### Calendar 2:
@@ -92,7 +92,7 @@ $j('.calendar.opt2 [id$="EventsWrapper"] > a').each(function(){
     $j( '.event-image img + img', this ).attr('aria-hidden','true').attr('alt','');
 });
 ```
-[Example](#)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=308&ssid=100613&vnf=1)
 
 *Two Column HTML*
 ```html
@@ -155,5 +155,5 @@ $j('.calendar.opt3 [id$="EventsWrapper"] > a').each(function () {
     $j('.event-image img + img', this).attr('aria-hidden', 'true').attr('alt', '');
 });
 ```
-[Example](#)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=309&ssid=100614&vnf=1)
 ***
