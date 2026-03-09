@@ -18,4 +18,4 @@ MINIPAGEPLUGINHERE
 <!-- end one-column -->
 ```
 
-[Example](#)
+[Example](https://www.summitparkclub.com/default.aspx?p=dynamicmodule&pageid=261&ssid=100553&vnf=1)
