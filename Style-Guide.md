@@ -76,7 +76,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 <div class="example_image">
 <a href="#" target="_blank">
 <div class="example_link">
-<span class="example_size fs-3">1600 x 900</span><span class="fs-2">DESCRIPTIONHERE</span>
+<span class="example_size fs-3">DIMENSIONSHERE</span><span class="fs-2">DESCRIPTIONHERE</span>
 <div class="img img-fluid" style="background-image: url('https://www.ceclients.com/sites/SITEDIRECTORYHERE/images/dynamic/getImage.gif?ID=999999')"></div>
 </div>
 </a>
@@ -87,7 +87,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 <div class="example_image">
 <a href="#" target="_blank">
 <div class="example_link">
-<span class="example_size fs-3">1600 x 900</span><span class="fs-2">DESCRIPTIONHERE</span>
+<span class="example_size fs-3">DIMENSIONSHERE</span><span class="fs-2">DESCRIPTIONHERE</span>
 <div class="img img-fluid" style="background-image: url('https://www.ceclients.com/sites/SITEDIRECTORYHERE/images/dynamic/getImage.gif?ID=999999')"></div>
 </div>
 </a>
