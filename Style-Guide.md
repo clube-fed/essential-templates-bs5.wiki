@@ -71,8 +71,8 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 <section class="guide-title"><span>Image Sizes</span></section>
 <section class="guide-section guide-images">
 <div class="images">
-<div class="row justify-content-center">
-<div class="col-12 col-md-6 mb-2h example">
+<div class="row justify-content-center row-cols-1 row-cols-md-2">
+<div class="col mb-2h example">
 <div class="example_image">
 <a href="#" target="_blank">
 <div class="example_link">
@@ -83,7 +83,7 @@ For the icons section, assuming they are Nucleo icons, the classes for them can 
 </div>
 </div>
 <!-- end guide image -->
-<div class="col-12 col-md-6 mb-2h example">
+<div class="col mb-2h example">
 <div class="example_image">
 <a href="#" target="_blank">
 <div class="example_link">
