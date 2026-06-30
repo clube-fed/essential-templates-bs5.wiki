@@ -8,11 +8,11 @@
 **Jump to:** 
 |[Header 1](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-1)|[Header 2](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-2)|
 | ------------- | ------------- |
-|[![Header 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-1)|[![Header 2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header2.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-2)|
+|[![Header 1](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header1.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-1)|[![Header 2](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header2.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-2)|
 
 |[Header 3](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-3)|[Header 4](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-4)|
 | ------------- | ------------- |
-|[![Header 3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header3.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-3)|[![Header 4](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header4.jpg)](https://github.com/clube-fed/essential-templates-2020/wiki/Headers#header-4)|
+|[![Header 3](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header3.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-3)|[![Header 4](https://static.clubessential.com/CEFED/_Axis-Website/Sites/SummitParkGolfCountryClub2026/images/githubwiki/header4.jpg)](https://github.com/clube-fed/essential-templates-bs5/wiki/Headers#header-4)|
 
 Archived: [Bootstrap 4 Headers](https://github.com/clube-fed/essential-templates-2020/wiki/Headers)
 ***
