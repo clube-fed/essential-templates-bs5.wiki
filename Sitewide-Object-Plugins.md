@@ -16,6 +16,10 @@ Hide Click to Edits:<input type="checkbox" id="toggle-edits" name="toggle-edits"
 <span>FED Scripts</span>&nbsp;
 [OBJECT PLUGIN HERE]
 </div>
+<div class="geo-scripts">
+<span>Site-wide GEO</span>&nbsp;
+[OBJECT PLUGIN HERE]
+</div>
 <div class="content-scripts">
 <span>CWS &amp; Content Load</span>&nbsp;
 [OBJECT PLUGIN HERE]
