@@ -17,7 +17,7 @@ Hide Click to Edits:<input type="checkbox" id="toggle-edits" name="toggle-edits"
 [OBJECT PLUGIN HERE]
 </div>
 <div class="geo-scripts">
-<span>Sitewide GEO</span>&nbsp;
+<span aria-hidden="true">Sitewide GEO</span>&nbsp;
 [OBJECT PLUGIN HERE]
 </div>
 <div class="content-scripts">
